@@ -1,0 +1,6 @@
+flask
+twilio
+openai
+groq
+psycopg2-binary
+python-dotenv
